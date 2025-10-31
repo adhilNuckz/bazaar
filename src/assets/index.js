@@ -1,5 +1,5 @@
 import logoDark  from './logoDark.png';
-import logoLight from './logoDark.png';
+import logoLight from './logoLight.png';
 import cartImg from './cart.png';
 import  googleLogo from './googleLogo.png';
 import paymentLogo from './paymentLogo.png';
